@@ -1,56 +1,51 @@
-﻿# Kasi Kota
+# Kasi Kota Co.
 
-**A digital food business website showcasing loaded kotas, chips and Russian meals.**
-
-Kasi Kota is a food business website concept designed to give customers an online place to explore a menu, learn about the business and prepare an order.
+**A responsive South African street-food website concept and interactive portfolio demonstration.**
 
 ## Project Overview
 
-The project demonstrates how HTML, CSS and JavaScript can be used to create a digital storefront for a local food business.
-
-The website brings together food presentation, menu browsing, business information and an order interface in one page.
+Kasi Kota Co. is a fictional food-business website created to demonstrate front-end web development skills. It presents a modern digital storefront inspired by South African township takeaway culture.
 
 ## Features
 
-- Food business homepage and introduction
-- Menu categories and food item presentation
-- Add-to-order interface with quantity controls
-- Order summary and total display
-- WhatsApp ordering interface
-- About and business information sections
-- Food gallery
-- Customer review section
-- Contact and location section
+- Responsive homepage and navigation
+- Food menu with item selection
+- Interactive shopping cart and quantity controls
+- Automatic order total calculation
+- Sample order message preview
+- Copyable sample order message
+- Food gallery and presentation sections
+- About, illustrative testimonials and contact sections
+- Demo-only location and business information
 
-## Technologies Used
+**Important:** This is a portfolio demonstration, not a live food business. No orders are submitted or sent through WhatsApp. Business details, prices, reviews and location are illustrative.
+
+## Technologies
 
 - HTML5
 - CSS3
 - JavaScript
-
-The website is currently contained in a single HTML file with embedded styling and JavaScript.
+- Embedded base64 images
 
 ## Project Structure
 
 ```text
 Kasi-Kota/
-│
-├── Kasi Kota Co. _ Loaded Kotas, Chips & Russians.html
-└── README.md
+|-- index.html
+|-- README.md
 ```
 
-## Development Status
+## Running the Project
 
-This is a website project and demonstration.
+Open `index.html` in a modern web browser. No build process or package installation is required.
 
-Some menu items, prices, business details, customer reviews and contact information are placeholders. These should be replaced with verified business information before the website is used by an actual business.
+## Deployment
 
-A live deployment has not yet been confirmed.
+The project is structured for static website hosting, including GitHub Pages. A public deployment should be verified before sharing a live URL.
 
 ## Developer
 
 **Phemelo Mogotsi**
-
 GitHub: https://github.com/phemelomogotsi3-hash
 
 ---
